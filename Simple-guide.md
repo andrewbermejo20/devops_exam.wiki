@@ -23,7 +23,7 @@
 - Add Environmental variables under tarvis target repository settings. Add **GITHUB_TOKEN**, **HEROKU_API_KEY**, **HEROKU_USERNAME** that will be used in CI builds.
 - Create travis file. Note to install and use Heroku CLI commands on deployment due to changes in Herokus release process.
 
-## Testing
+## Build and Deployment
 - Create two branches **development** and **production**
 - Only Prod commits should be deployed to Heroku
 
