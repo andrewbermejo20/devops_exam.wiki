@@ -1,5 +1,3 @@
-# Simple guide
-
 ## Requirements
 ### Services and account
 * github
