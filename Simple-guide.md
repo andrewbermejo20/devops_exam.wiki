@@ -27,7 +27,7 @@
 - Create two branches **development** and **production**
 - Only Prod commits should be deployed to Heroku
 
-## Reference
+## Links
 - **Output**: https://andrewbermejo20.github.io/devops_exam/
 - **CDN**: http://viewercdn-c228.kxcdn.com/devops_exam/
 
