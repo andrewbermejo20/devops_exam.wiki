@@ -28,9 +28,9 @@
 - Only Prod commits should be deployed to Heroku
 
 ## Reference
-**Output**: https://andrewbermejo20.github.io/devops_exam/
-**CDN**: http://viewercdn-c228.kxcdn.com/devops_exam/
+- **Output**: https://andrewbermejo20.github.io/devops_exam/
+- **CDN**: http://viewercdn-c228.kxcdn.com/devops_exam/
 
-**PR1 PASS**: https://github.com/andrewbermejo20/devops_exam/pull/1/checks
-**PR2 FAIL**: https://github.com/andrewbermejo20/devops_exam/pull/2/checks
+- **PR1 PASS**: https://github.com/andrewbermejo20/devops_exam/pull/1/checks
+- **PR2 FAIL**: https://github.com/andrewbermejo20/devops_exam/pull/2/checks
 
